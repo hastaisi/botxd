@@ -1,0 +1,13 @@
+{
+    "token": "BOT_TOKENINI_BURAYA_YAZ",
+    "prefix": ".",
+    "mongoURL": "mongodb://localhost:27017/botxd",
+    "playingMessage": "Developed by Percy",
+    "muteRoleName": "Muted",
+    "banLogChannel": "ban-log",
+    "muteLogChannel": "mute-log",
+    "watchUserId": "",
+    "watchChannelId": null,
+    "owners": [],
+    "staffRoles": []
+}
